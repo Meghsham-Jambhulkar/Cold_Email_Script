@@ -1,28 +1,25 @@
-# Cold Email Script (PDF-Based HR Outreach Automation)
+# Cold Email Script (PDF-Based HR Outreach)
 
-A Python automation script that reads HR / recruiter contact details from a **PDF file in a fixed tabular format** and sends personalized cold emails with a resume attached.
-
----
-
-## 🚀 Overview
-
-This project automates professional cold outreach by:
-
-- Reading HR contact details from a **structured table inside a PDF**
-- Validating email addresses before sending
-- Sending personalized emails via Gmail SMTP
-- Attaching a resume PDF to each email
-- Providing a **TEST MODE** to avoid accidental mass emails
-
-This script is ideal for job applications, recruiter outreach, and professional networking.
+A Python automation script that sends personalized cold emails by reading HR / recruiter contact details from a **PDF file with a mandatory column-based format** and attaching a resume.
 
 ---
 
-## 🗂 Project Structure
+## 🚀 What This Script Does
+
+- Reads HR contact details from a **PDF**
+- The PDF **must contain specific columns**
+- Extracts name, email, title, and company from the PDF
+- Sends personalized emails via Gmail SMTP
+- Attaches a resume PDF to every email
+- Includes a **TEST MODE** for safe testing
+
+---
+
+## 📁 Project Structure
 
 ```plaintext
 Cold_Email_Script/
-├── HR_Contact_List.pdf                     # PDF containing HR contacts (table format)
-├── Meghsham_Jambhulkar_Data_Engineer.pdf   # Resume attached in emails
-├── send_cold_emails.py                     # Main Python script
-├── README.md                               # Documentation
+├── HR_Contact_List.pdf                   # PDF with HR contacts (REQUIRED FORMAT)
+├── Meghsham_Jambhulkar_Data_Engineer.pdf # Resume attachment
+├── send_cold_emails.py                   # Main Python script
+├── README.md                             # Documentation
